@@ -11,7 +11,6 @@ const LANG_COLOR: Record<string, string> = { Python: '#3572A5', TypeScript: '#31
 
 export default function GitHub() {
   const [repos, setRepos] = useState<Repo[]>(repoFallback)
-  const [live, setLive] = useState(false)
   const [user, setUser] = useState<{ public_repos: number; followers: number } | null>(null)
 
   useEffect(() => {
@@ -21,7 +20,7 @@ export default function GitHub() {
         if (!Array.isArray(rs)) return
         const real = rs.filter(r => !r.fork && (r.size ?? 1) > 0)
         real.sort((a, b) => (PINNED.indexOf(a.name) + 1 || 99) - (PINNED.indexOf(b.name) + 1 || 99))
-        setRepos(real.slice(0, 9)); setUser(u); setLive(true)
+        setRepos(real.slice(0, 9)); setUser(u)
       })
       .catch(() => { /* sandboxed preview or rate limit: keep the static list */ })
   }, [])
@@ -50,7 +49,6 @@ export default function GitHub() {
             </li>
           ))}
         </ul>
-        <p className="small muted gh-note">{live ? 'Live from the GitHub API.' : 'My main repositories.'} GitHub Actions run the tests on Drift-monitor, deploy Battery_app, and test and deploy this website.</p>
       </div>
     </section>
   )

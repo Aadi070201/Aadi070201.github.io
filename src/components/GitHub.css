@@ -11,7 +11,6 @@
 .repo:hover .desc { color: var(--ink); }
 .repo .meta { display: flex; justify-content: flex-end; gap: 16px; font-size: 14px; color: var(--soft); white-space: nowrap; }
 .repo .meta i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
-.gh-note { margin-top: 16px; }
 @media (max-width: 760px) {
   .repo { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .repo .meta { justify-content: flex-start; }
