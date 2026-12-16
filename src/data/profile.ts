@@ -18,34 +18,34 @@ export const stats = [
   { value: '97%', label: 'defect accuracy on battery CT at Inner' },
 ]
 
-export type Job = { when: string; org: string; role: string; text: string; tags: string[]; mark?: string }
+export type Job = { when: string; org: string; role: string; text: string; tags: string[]; mark?: string; logo: string; short: string }
 
 export const jobs: Job[] = [
   {
-    when: 'Apr – Nov 2026', org: 'Medis Medical Imaging, Leiden', role: 'Deep Learning Engineer Intern', mark: '3× faster',
+    when: 'Apr – Nov 2026', org: 'Medis Medical Imaging, Leiden', role: 'Deep Learning Engineer Intern', logo: 'medis', short: 'Medis', mark: '3× faster',
     text: 'Built and independently owned a production PyTorch model that reasons over time-resolved angiogram sequences to pick key frames in the cardiac cycle. Shipped a mixed-precision version about 3× faster and 3.5× smaller (3.5 MB → 1 MB, 3.57× with OpenVINO), plus an image quality classifier at 99.83% AUC.',
     tags: ['PyTorch', 'mixed precision', 'OpenVINO', 'angiography', 'production'],
   },
   {
-    when: 'Sep 2024 – Aug 2026', org: 'Innertech.ai (Inner), Eindhoven', role: 'Deep Learning Intern', mark: '97% on real cells',
+    when: 'Sep 2024 – Aug 2026', org: 'Innertech.ai (Inner), Eindhoven', role: 'Deep Learning Intern', logo: 'inner', short: 'Inner', mark: '97% on real cells',
     text: 'Fault detection and classification in CT scans of EV battery cells. Anomaly detection with Anomalib (PaDiM) for faults with almost no labels, dedicated CNN classifiers where labels existed. 97% accuracy on cylindrical cells, shipped as a Gradio web app with defect heatmaps and CI/CD to Hugging Face.',
     tags: ['Anomalib', 'PaDiM', 'CNN', 'industrial CT', 'Gradio', 'GitHub Actions'],
   },
   {
-    when: 'Feb – Jul 2025', org: 'Philips, Eindhoven', role: 'Medical Imaging Research Intern', mark: '1.7° error',
+    when: 'Feb – Jul 2025', org: 'Philips, Eindhoven', role: 'Medical Imaging Research Intern', logo: 'philips', short: 'Philips', mark: '1.7° error',
     text: 'Registered 3D CT coronary arteries onto 2D X-ray so the pre-procedure vessel tree can be overlaid during image-guided interventions. Generated 5,000 synthetic CT/X-ray pairs with known ground truth and reached 1.7° mean error. Co-authored a research paper.',
     tags: ['2D/3D registration', 'CT', 'X-ray', 'synthetic data', 'research'],
   },
   {
-    when: 'Oct 2023 – Jul 2024', org: 'Ventura, Thane, India', role: 'Executive Project Manager, Application Support',
+    when: 'Oct 2023 – Jul 2024', org: 'Ventura, Thane, India', role: 'Executive Project Manager, Application Support', logo: 'ventura', short: 'Ventura',
     text: 'Agile delivery and L1/L2 support for a live stock-trading app. Built an incident dashboard, automated daily checks with cron jobs and did real-time analysis on market data.',
     tags: ['L1/L2 support', 'Linux', 'cron', 'SQL', 'agile'],
   },
 ]
 
 export const education = [
-  { when: '2024 – 2026', org: 'Eindhoven University of Technology', what: 'MSc AI & Engineering Systems', note: 'Thesis graded 8.0, written as an IEEE-style paper' },
-  { when: '2019 – 2023', org: 'K. J. Somaiya Institute of Technology, Mumbai', what: 'BTech Electronics & Telecommunication', note: 'Internship at Capgemini, object detection with YOLOv3' },
+  { logo: 'tue', short: 'TU/e', when: '2024 – 2026', org: 'Eindhoven University of Technology', what: 'MSc AI & Engineering Systems', note: 'Thesis graded 8.0, written as an IEEE-style paper' },
+  { logo: 'somaiya', short: 'KJSIT', when: '2019 – 2023', org: 'K. J. Somaiya Institute of Technology, Mumbai', what: 'BTech Electronics & Telecommunication', note: 'Internship at Capgemini, object detection with YOLOv3' },
 ]
 
 export type SkillGroup = { title: string; blurb: string; items: { name: string; level: 1 | 2 | 3; where: string }[] }
