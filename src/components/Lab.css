@@ -1,0 +1,84 @@
+.lab { overflow: hidden; }
+.lab::before { content: ''; position: absolute; inset: 0 0 auto; height: 520px; background: radial-gradient(ellipse 70% 100% at 70% 0, rgba(95, 211, 198, .12), transparent 70%); pointer-events: none; }
+.lab .wrap { position: relative; }
+.tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 34px; }
+.tabs button {
+  min-height: 48px; padding: 0 18px; border: 1.5px solid var(--line); border-radius: 8px; background: transparent; color: var(--soft);
+  font: 700 16px var(--font); cursor: pointer; transition: color .2s, border-color .2s, background .2s;
+}
+.tabs button:hover { color: var(--ink); border-color: var(--soft); }
+.tabs button[aria-selected=true] { background: var(--ink); border-color: var(--ink); color: #0c1820; }
+.demo { animation: develop .5s ease-out; }
+@keyframes develop { from { opacity: 0; filter: brightness(2.2) blur(3px); } }
+.demo { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.25fr); gap: clamp(20px, 3vw, 40px); align-items: start; }
+.demo h3 { font-size: 24px; margin-bottom: 10px; }
+.demo .note { font-size: 13.5px; color: var(--soft); margin-top: 16px; }
+@media (max-width: 900px) { .demo { grid-template-columns: minmax(0, 1fr); } }
+
+/* battery demo */
+.ct { position: relative; aspect-ratio: 1; max-width: 460px; margin: 0 auto 8px; border-radius: 50%; overflow: hidden; background: #0328ff; }
+.ct img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ct img.map { mix-blend-mode: normal; transition: opacity .2s; }
+.strip { display: flex; gap: 6px; overflow-x: auto; padding: 6px 2px 4px; scroll-snap-type: x proximity; }
+.strip button { flex: none; width: 64px; padding: 0; border: 2px solid transparent; border-radius: 10px; background: none; cursor: pointer; scroll-snap-align: start; }
+.strip button.on { border-color: var(--gold); }
+.strip img { width: 60px; height: 60px; border-radius: 8px; object-fit: cover; }
+.strip span { display: block; font-size: 11.5px; font-weight: 600; text-align: center; }
+.cm { border-collapse: collapse; font-size: 14px; margin-top: 4px; }
+.cm th, .cm td { padding: 6px 14px; border: 1px solid var(--line); text-align: center; }
+.cm th { color: var(--soft); font-weight: 600; }
+.cm td { font: 700 18px var(--display); }
+
+/* stent planner on real angiograms */
+.cases { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 16px 0 4px; }
+.cases button { padding: 0; border: 2px solid transparent; border-radius: 10px; background: none; cursor: pointer; color: var(--soft); font: 600 12px var(--font); }
+.cases button.on { border-color: var(--red); color: var(--ink); }
+.cases img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; filter: grayscale(1); }
+.cases span { display: block; padding: 3px 0; }
+.angio-grid { display: grid; gap: 14px; }
+.angio { width: 100%; max-width: 400px; margin: 0 auto; border-radius: 12px; background: #000; }
+
+/* drift monitor on real runs */
+.drift-top { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 18px; align-items: start; margin-bottom: 10px; }
+.drift-top figure { margin: 0; }
+.drift-top img { width: 150px; height: 150px; border-radius: 10px; image-rendering: auto; background: #000; }
+.drift-top figcaption { display: flex; gap: 6px; margin-top: 6px; }
+.drift-top figcaption button { flex: 1; min-height: 30px; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--soft); font: 600 12px var(--font); cursor: pointer; }
+.drift-top figcaption button.on { background: var(--ink); color: var(--bg); }
+.readout.alarms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; }
+.readout.alarms b { font-size: 20px; }
+@media (max-width: 520px) { .drift-top { grid-template-columns: minmax(0, 1fr); } .readout.alarms { grid-template-columns: minmax(0, 1fr); } }
+
+/* skin classifier */
+.drop { position: relative; display: grid; place-items: center; min-height: 280px; border: 2px dashed var(--line); border-radius: 16px; cursor: pointer; text-align: center; color: var(--soft); padding: 16px; overflow: hidden; }
+.drop.over, .drop:hover { border-color: var(--teal); color: var(--ink); }
+.drop img { max-height: 320px; border-radius: 10px; }
+.drop input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.preds { margin-top: 16px; display: grid; gap: 8px; }
+.preds .top .bar b, .preds .top .bar span { color: var(--ink); font-weight: 700; }
+.bar { display: grid; grid-template-columns: minmax(0, 10em) minmax(0, 1fr) 3.5em; gap: 10px; align-items: center; font-size: 14px; margin: 4px 0; }
+.bar i { display: block; height: 12px; border-radius: 9px; background: var(--line); }
+.bar s { display: block; height: 100%; border-radius: 9px; background: var(--red); transition: width .5s; }
+.bar b { text-align: right; }
+.perclass { margin-top: 16px; }
+.perclass summary { cursor: pointer; font-weight: 600; color: var(--teal); min-height: 32px; }
+
+/* 2D/3D registration */
+.field.check { display: flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 700; cursor: pointer; }
+.field.check input { width: 20px; height: 20px; accent-color: var(--red); }
+.reg-views { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 6px 0 14px; }
+.reg-views figure { margin: 0; }
+.reg-views canvas { width: 100%; aspect-ratio: 1; border-radius: 8px; background: #000; display: block; }
+.reg-views canvas[aria-label^="The 3D"] { cursor: grab; touch-action: pan-y; }
+.reg-views figcaption { font-size: 13px; color: var(--soft); margin-top: 6px; }
+.reg .chart { margin: 4px 0 10px; }
+.paper { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); }
+.paper h4 { font-size: 26px; margin-bottom: 20px; }
+.figs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.figs figure { margin: 0; }
+.figs figure.wide { grid-column: span 2; }
+.figs img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #000; border-radius: 6px; }
+.figs figure.wide img { aspect-ratio: 2 / 1; object-fit: contain; background: #fff; }
+.figs figcaption { font-size: 13.5px; color: var(--soft); margin-top: 8px; line-height: 1.45; }
+@media (max-width: 900px) { .figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .reg-views { grid-template-columns: minmax(0, 1fr); } }

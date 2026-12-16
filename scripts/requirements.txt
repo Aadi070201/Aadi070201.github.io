@@ -1,0 +1,16 @@
+torch
+torchvision
+numpy
+pillow
+scipy
+scikit-learn
+matplotlib
+pandas
+pyarrow
+onnxruntime
+scikit-image
+opencv-python-headless
+pycocotools
+networkx
+pydantic
+pyyaml

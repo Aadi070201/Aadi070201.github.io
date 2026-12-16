@@ -1,0 +1,98 @@
+[
+ {
+  "key": "contrast_shift|high|abrupt|0",
+  "first": {
+   "ks_score": 20,
+   "auroc": 29,
+   "embedding_maha": 20
+  }
+ },
+ {
+  "key": "contrast_shift|high|gradual|0",
+  "first": {
+   "ks_score": 24,
+   "auroc": 34,
+   "embedding_maha": 26
+  }
+ },
+ {
+  "key": "contrast_shift|low|abrupt|0",
+  "first": {
+   "ks_score": 21,
+   "auroc": null,
+   "embedding_maha": null
+  }
+ },
+ {
+  "key": "contrast_shift|low|gradual|0",
+  "first": {
+   "ks_score": 29,
+   "auroc": null,
+   "embedding_maha": null
+  }
+ },
+ {
+  "key": "contrast_shift|medium|abrupt|0",
+  "first": {
+   "ks_score": 20,
+   "auroc": 33,
+   "embedding_maha": 21
+  }
+ },
+ {
+  "key": "contrast_shift|medium|gradual|0",
+  "first": {
+   "ks_score": 24,
+   "auroc": 46,
+   "embedding_maha": 29
+  }
+ },
+ {
+  "key": "noise|high|abrupt|0",
+  "first": {
+   "ks_score": 20,
+   "auroc": 27,
+   "embedding_maha": 20
+  }
+ },
+ {
+  "key": "noise|high|gradual|0",
+  "first": {
+   "ks_score": 21,
+   "auroc": 29,
+   "embedding_maha": 20
+  }
+ },
+ {
+  "key": "noise|low|abrupt|0",
+  "first": {
+   "ks_score": 20,
+   "auroc": 28,
+   "embedding_maha": 20
+  }
+ },
+ {
+  "key": "noise|low|gradual|0",
+  "first": {
+   "ks_score": 22,
+   "auroc": 32,
+   "embedding_maha": 21
+  }
+ },
+ {
+  "key": "noise|medium|abrupt|0",
+  "first": {
+   "ks_score": 20,
+   "auroc": 27,
+   "embedding_maha": 20
+  }
+ },
+ {
+  "key": "noise|medium|gradual|0",
+  "first": {
+   "ks_score": 21,
+   "auroc": 30,
+   "embedding_maha": 20
+  }
+ }
+]

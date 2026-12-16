@@ -1,0 +1,388 @@
+{
+ "auroc": 1.0,
+ "trainGood": 43,
+ "testGood": 22,
+ "bad": 33,
+ "maxGood": 8.748,
+ "minBad": 10.612,
+ "items": [
+  {
+   "id": "good_00",
+   "label": "good",
+   "slice": "2017530",
+   "score": 7.056
+  },
+  {
+   "id": "good_01",
+   "label": "good",
+   "slice": "2017533",
+   "score": 7.091
+  },
+  {
+   "id": "good_02",
+   "label": "good",
+   "slice": "2017536",
+   "score": 7.091
+  },
+  {
+   "id": "good_03",
+   "label": "good",
+   "slice": "2017539",
+   "score": 6.989
+  },
+  {
+   "id": "good_04",
+   "label": "good",
+   "slice": "2017542",
+   "score": 7.015
+  },
+  {
+   "id": "good_05",
+   "label": "good",
+   "slice": "2017545",
+   "score": 7.018
+  },
+  {
+   "id": "good_06",
+   "label": "good",
+   "slice": "2017548",
+   "score": 6.94
+  },
+  {
+   "id": "good_07",
+   "label": "good",
+   "slice": "2017551",
+   "score": 7.134
+  },
+  {
+   "id": "good_08",
+   "label": "good",
+   "slice": "2017554",
+   "score": 8.748
+  },
+  {
+   "id": "good_09",
+   "label": "good",
+   "slice": "2017557",
+   "score": 6.895
+  },
+  {
+   "id": "good_10",
+   "label": "good",
+   "slice": "2017560",
+   "score": 7.665
+  },
+  {
+   "id": "good_11",
+   "label": "good",
+   "slice": "2017563",
+   "score": 6.558
+  },
+  {
+   "id": "good_12",
+   "label": "good",
+   "slice": "2017566",
+   "score": 7.742
+  },
+  {
+   "id": "good_13",
+   "label": "good",
+   "slice": "2017569",
+   "score": 7.019
+  },
+  {
+   "id": "good_14",
+   "label": "good",
+   "slice": "2017572",
+   "score": 7.283
+  },
+  {
+   "id": "good_15",
+   "label": "good",
+   "slice": "2017575",
+   "score": 7.176
+  },
+  {
+   "id": "good_16",
+   "label": "good",
+   "slice": "2017578",
+   "score": 7.251
+  },
+  {
+   "id": "good_17",
+   "label": "good",
+   "slice": "2017581",
+   "score": 6.745
+  },
+  {
+   "id": "good_18",
+   "label": "good",
+   "slice": "2017584",
+   "score": 7.087
+  },
+  {
+   "id": "good_19",
+   "label": "good",
+   "slice": "2017587",
+   "score": 7.021
+  },
+  {
+   "id": "good_20",
+   "label": "good",
+   "slice": "2017590",
+   "score": 6.974
+  },
+  {
+   "id": "good_21",
+   "label": "good",
+   "slice": "2017593",
+   "score": 7.564
+  },
+  {
+   "id": "bad_22",
+   "label": "bad",
+   "slice": "2016176",
+   "score": 11.916
+  },
+  {
+   "id": "bad_23",
+   "label": "bad",
+   "slice": "2016177",
+   "score": 11.876
+  },
+  {
+   "id": "bad_24",
+   "label": "bad",
+   "slice": "2016178",
+   "score": 12.028
+  },
+  {
+   "id": "bad_25",
+   "label": "bad",
+   "slice": "2016179",
+   "score": 12.786
+  },
+  {
+   "id": "bad_26",
+   "label": "bad",
+   "slice": "2016180",
+   "score": 11.912
+  },
+  {
+   "id": "bad_27",
+   "label": "bad",
+   "slice": "2016181",
+   "score": 13.099
+  },
+  {
+   "id": "bad_28",
+   "label": "bad",
+   "slice": "2016182",
+   "score": 13.001
+  },
+  {
+   "id": "bad_29",
+   "label": "bad",
+   "slice": "2016183",
+   "score": 12.411
+  },
+  {
+   "id": "bad_30",
+   "label": "bad",
+   "slice": "2016184",
+   "score": 10.612
+  },
+  {
+   "id": "bad_31",
+   "label": "bad",
+   "slice": "2016185",
+   "score": 11.612
+  },
+  {
+   "id": "bad_32",
+   "label": "bad",
+   "slice": "2016186",
+   "score": 11.372
+  },
+  {
+   "id": "bad_33",
+   "label": "bad",
+   "slice": "2016187",
+   "score": 12.122
+  },
+  {
+   "id": "bad_34",
+   "label": "bad",
+   "slice": "2016188",
+   "score": 12.503
+  },
+  {
+   "id": "bad_35",
+   "label": "bad",
+   "slice": "2016189",
+   "score": 12.397
+  },
+  {
+   "id": "bad_36",
+   "label": "bad",
+   "slice": "2016190",
+   "score": 12.347
+  },
+  {
+   "id": "bad_37",
+   "label": "bad",
+   "slice": "2016191",
+   "score": 12.568
+  },
+  {
+   "id": "bad_38",
+   "label": "bad",
+   "slice": "2016192",
+   "score": 12.109
+  },
+  {
+   "id": "bad_39",
+   "label": "bad",
+   "slice": "2016193",
+   "score": 12.254
+  },
+  {
+   "id": "bad_40",
+   "label": "bad",
+   "slice": "2016194",
+   "score": 10.989
+  },
+  {
+   "id": "bad_41",
+   "label": "bad",
+   "slice": "2016195",
+   "score": 11.119
+  },
+  {
+   "id": "bad_42",
+   "label": "bad",
+   "slice": "2016196",
+   "score": 11.512
+  },
+  {
+   "id": "bad_43",
+   "label": "bad",
+   "slice": "2016197",
+   "score": 10.995
+  },
+  {
+   "id": "bad_44",
+   "label": "bad",
+   "slice": "2016198",
+   "score": 13.237
+  },
+  {
+   "id": "bad_45",
+   "label": "bad",
+   "slice": "2016199",
+   "score": 13.055
+  },
+  {
+   "id": "bad_46",
+   "label": "bad",
+   "slice": "2016200",
+   "score": 12.65
+  },
+  {
+   "id": "bad_47",
+   "label": "bad",
+   "slice": "2016201",
+   "score": 12.014
+  },
+  {
+   "id": "bad_48",
+   "label": "bad",
+   "slice": "2016202",
+   "score": 11.414
+  },
+  {
+   "id": "bad_49",
+   "label": "bad",
+   "slice": "2016203",
+   "score": 12.118
+  },
+  {
+   "id": "bad_50",
+   "label": "bad",
+   "slice": "2016204",
+   "score": 12.553
+  },
+  {
+   "id": "bad_51",
+   "label": "bad",
+   "slice": "2016205",
+   "score": 11.823
+  },
+  {
+   "id": "bad_52",
+   "label": "bad",
+   "slice": "2016206",
+   "score": 12.354
+  },
+  {
+   "id": "bad_53",
+   "label": "bad",
+   "slice": "2016207",
+   "score": 12.428
+  },
+  {
+   "id": "bad_54",
+   "label": "bad",
+   "slice": "2016208",
+   "score": 12.898
+  },
+  {
+   "id": "train_55",
+   "label": "train",
+   "slice": "2017529",
+   "score": 6.714
+  },
+  {
+   "id": "train_56",
+   "label": "train",
+   "slice": "2017538",
+   "score": 6.881
+  },
+  {
+   "id": "train_57",
+   "label": "train",
+   "slice": "2017547",
+   "score": 6.89
+  },
+  {
+   "id": "train_58",
+   "label": "train",
+   "slice": "2017556",
+   "score": 6.99
+  },
+  {
+   "id": "train_59",
+   "label": "train",
+   "slice": "2017565",
+   "score": 6.573
+  },
+  {
+   "id": "train_60",
+   "label": "train",
+   "slice": "2017574",
+   "score": 6.535
+  },
+  {
+   "id": "train_61",
+   "label": "train",
+   "slice": "2017583",
+   "score": 6.597
+  },
+  {
+   "id": "train_62",
+   "label": "train",
+   "slice": "2017592",
+   "score": 6.388
+  }
+ ]
+}

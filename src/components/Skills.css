@@ -1,0 +1,33 @@
+.wall { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 60px clamp(32px, 6vw, 96px); }
+.group h3 { font-size: 15px; font-family: var(--font); font-weight: 700; color: var(--red); margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.words { margin: 0; line-height: 1; }
+.w {
+  display: inline-block; margin: 0 .3em .2em 0; padding: 0 .06em; text-align: left; border: 0; border-radius: 2px; color: var(--ink); cursor: pointer; font-family: var(--display);
+  background: linear-gradient(var(--marker), var(--marker)) 0 92% / 0 30% no-repeat; transition: background-size .3s ease-out, color .2s, transform .15s;
+}
+.w.l3 { font-size: clamp(24px, 2.4vw, 32px); font-weight: 750; font-stretch: 86%; }
+.w.l2 { font-size: clamp(22px, 2.1vw, 28px); font-weight: 500; font-stretch: 86%; }
+.w.l1 { font-size: clamp(20px, 1.8vw, 24px); font-weight: 300; font-stretch: 86%; color: var(--soft); }
+.w:hover, .w.on { background-size: 100% 30%; color: var(--ink); }
+
+.where { min-height: 3.4em; margin: 14px 0 0; padding-left: 14px; border-left: 3px solid var(--red); color: var(--soft); font-size: 16px; max-width: 52ch; }
+.where b { color: var(--ink); }
+
+.ship-head { margin-top: clamp(90px, 11vw, 150px); }
+.pipe { position: relative; list-style: none; margin: 0; padding: 30px 0 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 18px; counter-reset: s; }
+.pipe::before { content: ''; position: absolute; left: 0; right: 0; top: 37.5px; height: 3px; background: repeating-linear-gradient(90deg, var(--line) 0 9px, transparent 9px 15px); }
+.pipe::after { content: ''; position: absolute; left: 0; right: 0; top: 36px; height: 6px; border-radius: 3px; background: var(--red); transform-origin: left; transform: scaleX(var(--pp, 1)); }
+.pipe li { position: relative; padding-top: 34px; counter-increment: s; opacity: clamp(.25, calc((var(--pp, 1) * 7.4 - var(--i)) * 1.6), 1); }
+.pipe .dot { position: absolute; z-index: 1; top: 0; left: 0; width: 18px; height: 18px; border-radius: 50%; background: var(--bg); border: 3px solid var(--ink); }
+.pipe h4 { font-size: 22px; font-stretch: 86%; margin-bottom: 8px; }
+.pipe h4::before { content: counter(s); font: 700 14px var(--font); color: var(--red); margin-right: 8px; vertical-align: 3px; }
+.pipe p { font-size: 15px; color: var(--soft); margin-bottom: 8px; }
+.pipe small { display: block; font-size: 13.5px; font-weight: 700; color: var(--red); line-height: 1.4; }
+
+@media (max-width: 900px) {
+  .wall { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .pipe { grid-template-columns: minmax(0, 1fr); padding: 0; gap: 22px; }
+  .pipe::before { left: 7.5px; right: auto; top: 0; bottom: 0; width: 3px; height: auto; background: repeating-linear-gradient(180deg, var(--line) 0 9px, transparent 9px 15px); }
+  .pipe::after { left: 6px; right: auto; top: 0; bottom: 0; width: 6px; height: auto; transform-origin: top; transform: scaleY(var(--pp, 1)); }
+  .pipe li { padding: 0 0 0 36px; }
+}

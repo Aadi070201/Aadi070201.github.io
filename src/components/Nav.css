@@ -1,0 +1,7 @@
+.nav { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 18px; min-height: 60px; padding: 8px var(--gutter); background: rgba(230, 239, 243, .82); backdrop-filter: blur(12px) saturate(1.4); border-bottom: 1px solid var(--line); }
+.nav .brand { font: 700 20px var(--display); font-stretch: 86%; color: var(--ink); text-decoration: none; margin-right: auto; letter-spacing: -0.01em; }
+.nav .links { display: flex; gap: 4px; }
+.nav .links a { position: relative; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 15.5px; padding: 8px 12px; border-radius: 4px; }
+.nav .links a::after { content: ''; position: absolute; left: 10px; right: 10px; bottom: 4px; height: 3px; background: var(--red); transform: scaleX(0); transform-origin: left; transition: transform .25s; }
+.nav .links a:hover::after { transform: scaleX(1); }
+@media (max-width: 880px) { .nav .links a:not(.key) { display: none; } }
