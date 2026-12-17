@@ -44,7 +44,7 @@ export const jobs: Job[] = [
 ]
 
 export const education = [
-  { logo: 'tue', short: 'TU/e', when: '2024 – 2026', org: 'Eindhoven University of Technology', what: 'MSc AI & Engineering Systems', note: 'Thesis graded 8.0, written as an IEEE-style paper' },
+  { logo: 'tue', short: 'TU/e', when: '2024 – 2026', org: 'Eindhoven University of Technology', what: 'MSc AI & Engineering Systems', note: 'Thesis graded 8.0, written as an IEEE-style paper. Team internship graded 9.0' },
   { logo: 'somaiya', short: 'KJSIT', when: '2019 – 2023', org: 'K. J. Somaiya Institute of Technology, Mumbai', what: 'BTech Electronics & Telecommunication', note: 'Internship at Capgemini, object detection with YOLOv3' },
 ]
 
