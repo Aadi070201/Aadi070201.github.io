@@ -14,7 +14,7 @@ The code of my projects is private, and I wrote it myself. Each project has a pu
 |---|---|
 | Hero | Who I am and what I do |
 | Projects | Case studies with problem, approach, result and stack |
-| **Lab** | Six working demos, listed below |
+| **Lab** | Eight working demos, listed below |
 | Skills | Every skill linked to where it was actually used, plus the MLOps pipeline I follow |
 | The code | Links to the public README of every project in [`projects/`](projects/) |
 | Experience | Medis, Inner, Philips, Ventura, TU/e |
@@ -26,6 +26,8 @@ The code of my projects is private, and I wrote it myself. Each project has a pu
 - **Battery defects**: real CT slices of cylindrical EV cells from Inner, scored by PaDiM (ResNet-18, layers 1–3). Heatmaps, an adjustable alarm threshold with a live confusion matrix, and a score strip for every test slice.
 - **Drift monitor**: real per-day results from the [Drift-monitor](projects/Drift-monitor/) study, with a ResNet-18 on PneumoniaMNIST and six drift types, plus real X-rays with each drift applied. The CUSUM alarm logic is ported (`src/lib/drift.ts`) and tested against the Python alarms.
 - **Nutrition RAG**: the retrieval step of my chatbot (TF-IDF + maximal marginal relevance) over its real knowledge base.
+- **Poker bot**: play Kuhn poker against our TU/e PokerBot. Its CNN reads a noisy card image in the browser (TensorFlow.js, same predictions as Keras on all 144 test cards) and the strategy is a port of `agent.py` (`src/lib/kuhn.ts`, tested). The CNN was trained with the project's own code and card generator (`scripts/train_card_reader.py`).
+- **Mushroom check**: my Random Forest (15 trees, depth 10) with its scikit-learn pipeline, exported tree by tree and evaluated in the browser (`src/lib/mushroom.ts`). It gives the same probabilities as scikit-learn and the notebook's 97.1% test accuracy (`scripts/export_mushroom.py`).
 - **Skin classifier**: my trained MobileNetV2, converted to TensorFlow.js (float16, 5 MB). It runs entirely in the visitor's browser, and its predictions match the Keras model within 0.005.
 
 ## Stack
@@ -37,7 +39,7 @@ React 18 · TypeScript · Vite · Vitest · ESLint · TensorFlow.js · Web Worke
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm test           # 35 unit tests, incl. the TS ports checked against the Python results
+npm test           # 40 unit tests, incl. the TS ports checked against the Python results
 npm run build      # production build in dist/
 ```
 

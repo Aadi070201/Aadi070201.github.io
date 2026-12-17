@@ -82,3 +82,41 @@
 .figs figcaption { font-size: 13.5px; color: var(--soft); margin-top: 8px; line-height: 1.45; }
 @media (max-width: 900px) { .figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .reg-views { grid-template-columns: minmax(0, 1fr); } }
+
+/* Poker */
+.poker { display: grid; gap: 14px; }
+.poker .seat { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.poker .seat.you { border-top: 1px solid var(--line); padding-top: 14px; }
+.poker .who { font-weight: 700; color: var(--soft); min-width: 34px; }
+.pcard { position: relative; display: flex; gap: 14px; align-items: center; }
+.pcard > b, .pcard.back > span { display: grid; place-items: center; width: 74px; height: 104px; border-radius: 8px; background: #f6f3ea; color: #0c1820; font: 700 44px/1 Georgia, serif; box-shadow: 0 8px 18px -8px #000; animation: deal .35s ease-out; }
+.pcard > i { position: absolute; left: 7px; top: 5px; font: 700 14px Georgia, serif; color: #0c1820; font-style: normal; }
+.pcard.back > span { background: repeating-linear-gradient(45deg, var(--red) 0 6px, #b30f33 6px 12px); border: 4px solid #f6f3ea; box-sizing: border-box; }
+@keyframes deal { from { transform: translateY(-10px) rotate(-6deg); opacity: 0; } }
+.pcard .seen { margin: 0; display: flex; gap: 10px; align-items: center; }
+.pcard .seen canvas { width: 72px; height: 72px; image-rendering: pixelated; border-radius: 4px; background: #fff; }
+.pcard .seen figcaption { font-size: 14px; color: var(--soft); max-width: 22ch; }
+.moves { list-style: none; margin: 0; padding: 10px 0; min-height: 86px; display: grid; gap: 4px; align-content: start; }
+.moves li { font-size: 15.5px; }
+.moves .why { color: var(--soft); }
+.moves .res { font-weight: 700; margin-top: 4px; }
+
+/* Mushroom */
+.verdict { display: grid; gap: 2px; margin: 22px 0 10px; }
+.verdict b { font: 800 44px/1 var(--display); font-stretch: 86%; }
+.verdict.ok b { color: var(--teal); }
+.verdict.bad b { color: var(--red); }
+.verdict span { color: var(--soft); font-size: 15px; }
+.trees { display: flex; gap: 5px; margin-bottom: 22px; }
+.trees i { width: 16px; height: 22px; clip-path: polygon(50% 0, 100% 75%, 62% 75%, 62% 100%, 38% 100%, 38% 75%, 0 75%); transition: background .3s; }
+.trees i.e { background: var(--teal); }
+.trees i.p { background: var(--red); }
+.imp-title { font: 700 14px var(--font); color: var(--soft); margin: 0 0 8px; }
+.imp div { display: grid; grid-template-columns: 150px minmax(0, 1fr); align-items: center; gap: 10px; font-size: 14px; margin-bottom: 5px; }
+.imp i { height: 6px; border-radius: 3px; background: var(--soft); }
+.shroom { display: grid; gap: 14px; }
+.shroom fieldset { border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+.shroom legend { font: 700 18px var(--display); font-stretch: 86%; color: var(--ink); margin-bottom: 8px; padding: 0; }
+.shroom .field { font-size: 13.5px; }
+.shroom select, .shroom input { min-height: 38px; font-size: 15px; }
+@media (max-width: 520px) { .shroom fieldset { grid-template-columns: minmax(0, 1fr); } .imp div { grid-template-columns: 120px minmax(0, 1fr); } }

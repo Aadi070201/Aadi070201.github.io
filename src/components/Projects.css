@@ -61,3 +61,4 @@
   .films { grid-template-columns: minmax(0, 1fr); gap: 52px; }
   .pin:nth-child(n) { margin-top: 0; }
 }
+.scrap .row { margin-top: 6px; gap: 8px; }

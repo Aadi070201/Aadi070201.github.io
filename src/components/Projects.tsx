@@ -72,6 +72,10 @@ export default function Projects({ onTry }: { onTry: (demo: string) => void }) {
               <p>Also from TU/e courses.</p>
               <p>A <a href={readme('pokerbot')}>Kuhn poker bot</a> that reads its cards with a CNN and adapts to the other player (group project).</p>
               <p>A <a href={readme('Mushroom_predit')}>mushroom classifier</a> with proper pipelines, tuning and tests.</p>
+              <div className="row">
+                <button className="btn small primary" onClick={() => onTry('poker')}>Play the poker bot</button>
+                <button className="btn small" onClick={() => onTry('mushroom')}>Try the mushroom check</button>
+              </div>
             </aside>
           </div>
         </div>

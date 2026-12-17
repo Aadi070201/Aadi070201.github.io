@@ -1,6 +1,8 @@
 # PokerBot: Kuhn poker agent with card recognition
 
 > **The source code is private.** This was a group project for a TU/e course. If you would like to see the code, email me at aadi070201@gmail.com.
+>
+> Play against the bot on my portfolio, [aadi070201.github.io](https://aadi070201.github.io/#lab).
 
 An agent that plays a simplified version of poker (Kuhn poker) against other teams' bots over gRPC. Cards are dealt as **images**, so the agent first has to recognise its card before it can decide to bet, call, check or fold.
 

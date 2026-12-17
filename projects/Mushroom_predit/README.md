@@ -1,6 +1,8 @@
 # Mushroom Edibility Prediction
 
 > **The source code is private.** I wrote all of the code in this project myself. If you would like to see it, email me at aadi070201@gmail.com and I will walk you through it or give you access.
+>
+> Try the model live on my portfolio, [aadi070201.github.io](https://aadi070201.github.io/#lab).
 
 A proof of concept for a foraging app. You enter the features of a mushroom you found (cap shape, colour, gill spacing, stem size and so on) and get an indication of whether it is edible or poisonous.
 

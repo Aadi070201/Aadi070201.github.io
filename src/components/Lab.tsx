@@ -4,6 +4,8 @@ import BatteryDefects from '../demos/BatteryDefects'
 import NutritionSearch from '../demos/NutritionSearch'
 import SkinResults from '../demos/SkinResults'
 import Registration from '../demos/Registration'
+import PokerDemo from '../demos/PokerDemo'
+import MushroomDemo from '../demos/MushroomDemo'
 import './Lab.css'
 
 const DEMOS = [
@@ -13,6 +15,8 @@ const DEMOS = [
   { id: 'drift', label: 'Drift monitor', C: DriftMonitor },
   { id: 'rag', label: 'Nutrition RAG', C: NutritionSearch },
   { id: 'skin', label: 'Skin classifier', C: SkinResults },
+  { id: 'poker', label: 'Poker bot', C: PokerDemo },
+  { id: 'mushroom', label: 'Mushroom check', C: MushroomDemo },
 ]
 
 export default function Lab({ active, setActive }: { active: string; setActive: (id: string) => void }) {
@@ -22,7 +26,7 @@ export default function Lab({ active, setActive }: { active: string; setActive: 
       <div className="wrap">
         <div className="head">
           <h2 data-node>The lab</h2>
-          <p className="lede">The reading room. These are my projects running in your browser on real data. Real angiograms, real chest X-ray results, real battery CT from Inner, my trained skin model, and the registration loop from my Philips project. Go ahead and break them.</p>
+          <p className="lede">The reading room. These are my projects running in your browser on real data. Real angiograms, real chest X-ray results, real battery CT from Inner, my trained skin model, the registration loop from my Philips project, a poker bot that reads its cards, and a mushroom classifier. Go ahead and break them.</p>
         </div>
         <div className="tabs" role="tablist">
           {DEMOS.map(d => (
