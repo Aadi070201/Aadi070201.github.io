@@ -51,7 +51,7 @@ export default function BatteryDefects() {
             <tr><th>Good cell</th><td className={fp ? 'bad' : ''}>{fp}</td><td className="ok">{tn}</td></tr>
           </tbody>
         </table>
-        <p className="note">ResNet-18 features from layers 1 to 3, 100 random dimensions, a Gaussian per location. Each cell is centred on its can wall and trained with 8 rotations, and scoring covers the electrode winding only. Trained on {data.trainGood} good slices, tested on {data.testGood} held-out good slices and {data.bad} slices from a defective cell. Image AUROC {data.auroc.toFixed(2)}. The good and defective slices come from two different cells. <a href="https://github.com/Aadi070201/Battery_app">App code on GitHub</a></p>
+        <p className="note">ResNet-18 features from layers 1 to 3, 100 random dimensions, a Gaussian per location. Each cell is centred on its can wall and trained with 8 rotations, and scoring covers the electrode winding only. Trained on {data.trainGood} good slices, tested on {data.testGood} held-out good slices and {data.bad} slices from a defective cell. Image AUROC {data.auroc.toFixed(2)}. The good and defective slices come from two different cells. <a href="https://github.com/Aadi070201/Aadi070201.github.io/tree/main/projects/Battery_app">Project README</a></p>
       </div>
       <div className="card" ref={ref}>
         <div className="readout">

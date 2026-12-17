@@ -61,7 +61,7 @@ export default function DriftMonitor() {
           </label>
           <label className="field">Simulated deployment <b>#{seed + 1} of {data.meta.seeds.length}</b><input type="range" min={0} max={data.meta.seeds.length - 1} value={seed} onChange={e => setSeed(+e.target.value)} /></label>
         </div>
-        <p className="note">Every number here comes from the real experiment: model outputs on real X-rays, with your choice of drift applied by the project's own code. All monitors use the same two-sided CUSUM, calibrated to about one false alarm per 60 days. The site's alarm code is a port of the Python and is tested against it. <a href="https://github.com/Aadi070201/Drift-monitor">Code on GitHub</a></p>
+        <p className="note">Every number here comes from the real experiment: model outputs on real X-rays, with your choice of drift applied by the project's own code. All monitors use the same two-sided CUSUM, calibrated to about one false alarm per 60 days. The site's alarm code is a port of the Python and is tested against it. <a href="https://github.com/Aadi070201/Aadi070201.github.io/tree/main/projects/Drift-monitor">Project README</a></p>
       </div>
       <div className="card" ref={ref}>
         <div className="drift-top">

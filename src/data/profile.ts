@@ -167,6 +167,9 @@ export const projects: Project[] = [
 ]
 
 // Used when the live GitHub API is not reachable (for example in a sandboxed preview).
+/** Public README for a project. The code repos are private, the READMEs live in the website repo. */
+export const readme = (repo: string) => `https://github.com/Aadi070201/Aadi070201.github.io/tree/main/projects/${repo}`
+
 export const repoFallback = [
   { name: 'virtual_stenting', description: 'Angiogram segmentation, FFR physics, neural surrogate and stent planner', language: 'Python' },
   { name: 'Drift-monitor', description: 'Which drift monitor catches a failing medical AI model first?', language: 'Python' },
@@ -174,4 +177,6 @@ export const repoFallback = [
   { name: 'Skin-disease', description: '22-class skin condition classifier with a Flask web app', language: 'Jupyter Notebook' },
   { name: 'Nutrition_chatbot', description: 'RAG backend: FastAPI, FAISS, MiniLM, Llama 3.1', language: 'Python' },
   { name: 'Chatbot_frontend', description: 'Next.js chat interface for the nutrition bot', language: 'TypeScript' },
+  { name: 'Mushroom_predit', description: 'Edible or not, with scikit-learn pipelines and tests', language: 'Python' },
+  { name: 'pokerbot', description: 'Kuhn poker agent with a Keras card reader (TU/e group project)', language: 'Python' },
 ]

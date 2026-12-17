@@ -6,7 +6,7 @@ const links: [string, string, boolean][] = [
   ['Projects', '#projects', false],
   ['Lab', '#lab', true],
   ['Skills', '#skills', false],
-  ['GitHub', '#github', false],
+  ['Code', '#github', false],
   ['Experience', '#experience', false],
   ['Contact', '#contact', true],
 ]

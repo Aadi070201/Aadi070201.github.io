@@ -99,7 +99,7 @@ export default function StentPlanner() {
           <button className="btn primary" onClick={runPlan} disabled={busy}>{busy ? 'Searching…' : 'Suggest shortest plan'}</button>
           <button className="btn" onClick={() => { setStents([]); setMsg('') }}>Remove stents</button>
         </div>
-        <p className="note">Click the diameter chart to place a stent and drag it to move. The diameter is picked from a stent catalogue to match the local reference. The solver is a TypeScript port of my Python code, unit-tested to give the same FFR on these cases. ARCADE images are CC BY 4.0, 0.3 mm/px calibration is assumed. Research prototype, not for clinical use. <a href="https://github.com/Aadi070201/virtual_stenting">Code on GitHub</a></p>
+        <p className="note">Click the diameter chart to place a stent and drag it to move. The diameter is picked from a stent catalogue to match the local reference. The solver is a TypeScript port of my Python code, unit-tested to give the same FFR on these cases. ARCADE images are CC BY 4.0, 0.3 mm/px calibration is assumed. Research prototype, not for clinical use. <a href="https://github.com/Aadi070201/Aadi070201.github.io/tree/main/projects/virtual_stenting">Project README</a></p>
       </div>
       <div className="card" ref={ref}>
         <div className="readout">

@@ -1,8 +1,10 @@
-# Aditya Kulkarni · Portfolio
+# Aditya Kulkarni, Portfolio
 
 Interactive portfolio of a deep learning engineer for medical imaging. Visitors can **use** the projects in the browser instead of just reading about them.
 
 **Live site:** https://aadi070201.github.io/
+
+The code of my projects is private, and I wrote it myself. Each project has a public README in [`projects/`](projects/). Email me at aadi070201@gmail.com if you'd like to see the code.
 
 ![Screenshot](docs/screenshot.png)
 
@@ -10,19 +12,19 @@ Interactive portfolio of a deep learning engineer for medical imaging. Visitors 
 
 | Section | What it does |
 |---|---|
-| Hero | A live, procedurally grown coronary angiogram. Click to inject contrast |
+| Hero | Who I am and what I do |
 | Projects | Case studies with problem, approach, result and stack |
-| **Lab** | Five working demos, listed below |
+| **Lab** | Six working demos, listed below |
 | Skills | Every skill linked to where it was actually used, plus the MLOps pipeline I follow |
-| GitHub | Repositories pulled live from the GitHub API, with a static fallback |
+| The code | Links to the public README of every project in [`projects/`](projects/) |
 | Experience | Medis, Inner, Philips, Ventura, TU/e |
 
 ### The lab (all on real data)
 
-- **Stent planner**: 8 real coronary angiograms from the public ARCADE dataset (CC BY 4.0). My U-Net (ONNX) segments the vessels, QCA measures the lumen, and the reduced-order flow solver from [virtual_stenting](https://github.com/Aadi070201/virtual_stenting) computes FFR. The solver and stent model are ported to TypeScript (`src/lib/ffr.ts`) and unit-tested to match the Python results on every case. The planner runs in a Web Worker.
+- **Stent planner**: 8 real coronary angiograms from the public ARCADE dataset (CC BY 4.0). My U-Net (ONNX) segments the vessels, QCA measures the lumen, and the reduced-order flow solver from [virtual_stenting](projects/virtual_stenting/) computes FFR. The solver and stent model are ported to TypeScript (`src/lib/ffr.ts`) and unit-tested to match the Python results on every case. The planner runs in a Web Worker.
 - **2D/3D registration**: the loop from my Philips project, which aligns a 3D coronary tree from CT with a 2D X-ray. It renders a DRR at the current pose, compares it with the target and corrects the pose until they match, also with a simulated total occlusion. In the project a trained network predicts each correction. In the browser an image-similarity optimiser does it, on a generated 3D tree (`src/lib/registration.ts`, tested). Figures from the paper sit below the demo.
 - **Battery defects**: real CT slices of cylindrical EV cells from Inner, scored by PaDiM (ResNet-18, layers 1–3). Heatmaps, an adjustable alarm threshold with a live confusion matrix, and a score strip for every test slice.
-- **Drift monitor**: real per-day results from the [Drift-monitor](https://github.com/Aadi070201/Drift-monitor) study, with a ResNet-18 on PneumoniaMNIST and six drift types, plus real X-rays with each drift applied. The CUSUM alarm logic is ported (`src/lib/drift.ts`) and tested against the Python alarms.
+- **Drift monitor**: real per-day results from the [Drift-monitor](projects/Drift-monitor/) study, with a ResNet-18 on PneumoniaMNIST and six drift types, plus real X-rays with each drift applied. The CUSUM alarm logic is ported (`src/lib/drift.ts`) and tested against the Python alarms.
 - **Nutrition RAG**: the retrieval step of my chatbot (TF-IDF + maximal marginal relevance) over its real knowledge base.
 - **Skin classifier**: my trained MobileNetV2, converted to TensorFlow.js (float16, 5 MB). It runs entirely in the visitor's browser, and its predictions match the Keras model within 0.005.
 

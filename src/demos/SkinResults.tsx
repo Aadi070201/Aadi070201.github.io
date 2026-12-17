@@ -58,7 +58,7 @@ export default function SkinResults() {
         <h3>Skin disease classifier</h3>
         <p>This is my trained MobileNetV2, converted to TensorFlow.js and running entirely in your browser. Your photo is never uploaded anywhere. Drop in a close-up of a skin condition and it returns the five most likely of 22 conditions, just like my Flask app.</p>
         <div className="readout"><div>Top-1 accuracy<b>35%</b></div><div>Mean top-5<b className="ok">67%</b></div><div>Chance<b>4.5%</b></div></div>
-        <p className="note">Trained on 13,898 photos and tested on 1,546 held-out photos. The browser version gives the same top predictions as the original Keras model, with probabilities within 0.005. Not a diagnosis: see a doctor about anything that worries you. <a href="https://github.com/Aadi070201/Skin-disease">Code on GitHub</a></p>
+        <p className="note">Trained on 13,898 photos and tested on 1,546 held-out photos. The browser version gives the same top predictions as the original Keras model, with probabilities within 0.005. Not a diagnosis: see a doctor about anything that worries you. <a href="https://github.com/Aadi070201/Aadi070201.github.io/tree/main/projects/Skin-disease">Project README</a></p>
         <details className="perclass">
           <summary>Test-set accuracy per condition</summary>
           <label className="field" style={{ margin: '10px 0' }}>Show

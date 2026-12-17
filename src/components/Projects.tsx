@@ -1,5 +1,5 @@
 import { useState, type CSSProperties } from 'react'
-import { profile, projects, type Project } from '../data/profile'
+import { projects, readme, type Project } from '../data/profile'
 import kb from '../data/kb.json'
 import { CLASSES } from '../data/skin'
 import './Projects.css'
@@ -48,7 +48,7 @@ function Film({ p, i, onTry }: { p: Project; i: number; onTry: (demo: string) =>
           <p className="stack">{p.stack.join(', ')}</p>
           <div className="row">
             <button className="btn small" onClick={() => setFlip(false)}>Flip back</button>
-            {p.repo && <a className="btn small" href={`${profile.github}/${p.repo}`}>Code</a>}
+            {p.repo && <a className="btn small" href={readme(p.repo)}>README</a>}
             {p.demo && <button className="btn small primary" onClick={() => onTry(p.demo!)}>Try it</button>}
           </div>
         </div>
@@ -69,9 +69,9 @@ export default function Projects({ onTry }: { onTry: (demo: string) => void }) {
           {projects.map((p, i) => <Film key={p.id} p={p} i={i} onTry={onTry} />)}
           <div className="pin scrap-pin" data-tilt style={{ '--rot': '1deg' } as CSSProperties}>
             <aside className="scrap">
-              <p>Also on GitHub, from TU/e courses.</p>
-              <p>A <a href={`${profile.github}/pokerbot`}>Kuhn poker bot</a> that reads its cards with a CNN and adapts to the other player.</p>
-              <p>A <a href={`${profile.github}/Mushroom_predit`}>mushroom classifier</a> with proper pipelines, tuning and tests.</p>
+              <p>Also from TU/e courses.</p>
+              <p>A <a href={readme('pokerbot')}>Kuhn poker bot</a> that reads its cards with a CNN and adapts to the other player (group project).</p>
+              <p>A <a href={readme('Mushroom_predit')}>mushroom classifier</a> with proper pipelines, tuning and tests.</p>
             </aside>
           </div>
         </div>
