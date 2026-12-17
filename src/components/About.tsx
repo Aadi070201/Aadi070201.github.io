@@ -1,4 +1,5 @@
 import { profile } from '../data/profile'
+import EmailButton from './EmailButton'
 import './About.css'
 
 const languages: [string, string, number][] = [
@@ -35,7 +36,7 @@ export default function About() {
           <p className="lede">I'm looking for roles in deep learning, medical imaging and MLOps in the Netherlands. I can start right away on my orientation year permit, no sponsorship needed.</p>
           <a className="mail" href={`mailto:${profile.email}`}>{profile.email}</a>
           <div className="row">
-            <a className="btn primary" href={`mailto:${profile.email}`}>Email me</a>
+            <EmailButton label="Email me" primary />
             <a className="btn" href={profile.linkedin}>LinkedIn</a>
             <a className="btn" href={profile.github}>GitHub</a>
           </div>

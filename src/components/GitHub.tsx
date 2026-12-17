@@ -1,4 +1,5 @@
-import { profile, readme, repoFallback } from '../data/profile'
+import { readme, repoFallback } from '../data/profile'
+import EmailButton from './EmailButton'
 import './GitHub.css'
 
 const LANG_COLOR: Record<string, string> = { Python: '#3572A5', TypeScript: '#3178c6', 'Jupyter Notebook': '#DA5B0B', JavaScript: '#f1e05a' }
@@ -12,7 +13,7 @@ export default function GitHub() {
             <h2 data-node>The code</h2>
             <p className="lede">My project code is private, and I wrote it myself. Each project has a public README with the problem, the approach and the results. I'm happy to walk you through the code or give you access, just ask.</p>
           </div>
-          <a className="btn" href={`mailto:${profile.email}?subject=Code%20access`}>Ask for code access</a>
+          <EmailButton label="Ask for code access" subject="Code access" />
         </div>
         <ul className="repos">
           {repoFallback.map(r => (
