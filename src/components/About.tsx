@@ -35,6 +35,10 @@ export default function About() {
           <h2 data-node>Let's talk</h2>
           <p className="lede">I'm looking for roles in deep learning, medical imaging and MLOps in the Netherlands. I can start right away on my orientation year permit, no sponsorship needed.</p>
           <a className="mail" href={`mailto:${profile.email}`}>{profile.email}</a>
+          <dl className="phones">
+            <div><dt>Phone</dt><dd><a href={`tel:${profile.phone.tel}`}>{profile.phone.show}</a></dd></div>
+            <div><dt>WhatsApp</dt><dd><a href={profile.whatsapp.link} target="_blank" rel="noopener">{profile.whatsapp.show}</a></dd></div>
+          </dl>
           <div className="row">
             <EmailButton label="Email me" primary />
             <a className="btn" href={profile.linkedin}>LinkedIn</a>

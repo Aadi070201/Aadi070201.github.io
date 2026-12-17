@@ -16,5 +16,12 @@
   background: linear-gradient(currentColor, currentColor) 0 100% / 0 3px no-repeat; transition: background-size .35s;
 }
 .mail:hover, .mail:focus-visible { background-size: 100% 3px; }
+.mail { margin-bottom: 18px; }
+.phones { display: flex; flex-wrap: wrap; gap: 10px 40px; margin: 0 0 30px; }
+.phones div { display: grid; gap: 2px; }
+.phones dt { font-size: 14px; color: var(--soft); }
+.phones dd { margin: 0; }
+.phones a { font: 700 clamp(20px, 2.2vw, 26px)/1.2 var(--display); font-stretch: 86%; color: var(--ink); text-decoration: none; }
+.phones a:hover, .phones a:focus-visible { color: var(--marker); }
 .footer { margin-top: 90px; padding: 22px 0; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; max-width: var(--max); margin-inline: auto; }
 @media (max-width: 760px) { .about-grid { grid-template-columns: minmax(0, 1fr); } }

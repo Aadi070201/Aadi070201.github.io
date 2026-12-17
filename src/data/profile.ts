@@ -5,6 +5,8 @@ export const profile = {
   role: 'Deep learning engineer for medical imaging',
   location: 'Eindhoven, the Netherlands',
   email: 'aadi070201@gmail.com',
+  phone: { show: '+31 6 1751 0013', tel: '+31617510013' },
+  whatsapp: { show: '+91 91677 95249', link: 'https://wa.me/919167795249' },
   github: 'https://github.com/Aadi070201',
   githubUser: 'Aadi070201',
   linkedin: 'https://www.linkedin.com/in/aditya-kulkarni-695211242/',
